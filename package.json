@@ -1,0 +1,12 @@
+{
+  "name": "fingerpie",
+  "version": "0.1.0",
+  "description": "Pi extension for SilverFinger memory engine",
+  "type": "module",
+  "private": true,
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
